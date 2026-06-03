@@ -125,3 +125,23 @@ Gunakan Serial Monitor (Baudrate `115200`) untuk mengirimkan perintah langsung k
 *   `set sistem [voltase]`: Mengatur batas proteksi tegangan baterai rendah (contoh: `set sistem 11.5`).
 *   `set solar [voltase]`: Mengatur batas proteksi tegangan panel surya rendah (contoh: `set solar 17.5`).
 *   `status` / `wifi` / `waktu`: Menampilkan status sistem, Wi-Fi, dan waktu NTP.
+
+---
+
+## 📱 App Preview
+
+### Antarmuka Aplikasi Blynk IoT
+Di bawah ini adalah tampilan antarmuka aplikasi Blynk IoT untuk monitoring dan kontrol:
+
+| Blynk Dashboard 1 | Blynk Dashboard 2 |
+| :---: | :---: |
+| ![Blynk Dashboard 1](blynk%201.jpeg) | ![Blynk Dashboard 2](blynk%202.jpeg) |
+
+### Logging Data Google Sheets
+Di bawah ini adalah tampilan perekaman data telemetri yang tersimpan di Google Sheets secara berkala:
+
+| Google Sheets Log 1 | Google Sheets Log 2 |
+| :---: | :---: |
+| ![Google Sheets Log 1](sheet1.jpeg) | ![Google Sheets Log 2](sheet2.jpeg) |
+
+
