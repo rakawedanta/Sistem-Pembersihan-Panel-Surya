@@ -57,18 +57,17 @@ Ikuti langkah-langkah berikut untuk memprogram board ESP32:
 Sesuaikan kredensial Blynk, Wi-Fi, dan Google Sheets Anda pada bagian awal kode utama proyek:
 
 ```cpp
-#define BLYNK_TEMPLATE_ID   "TMPL62dhjIdbz"
-#define BLYNK_TEMPLATE_NAME "test"
-#define BLYNK_AUTH_TOKEN    "bMuyoTwgeimOKs4Z9k_fOMXqrYKBxFAL"
+#define BLYNK_TEMPLATE_ID   ""
+#define BLYNK_TEMPLATE_NAME ""
+#define BLYNK_AUTH_TOKEN    ""
 
 // --- Koneksi Wi-Fi ---
-const char* ssid     = "tumplear";
-const char* password = "payangan";
+const char* ssid     = "";
+const char* password = "";
 
 // --- Google Sheets Webhook App Script ---
 const char* GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/"
-  "AKfycbyOma_NkRvebj6D7DgdeZZzu5rPMbEvvQ9alKri_4acC8nMgEf_y2I5miYpFcOi1O9y/exec";
+  "";
 ```
 
 ### 3. Pengaturan Driver & Arus Stepper (Hardware Configuration)
